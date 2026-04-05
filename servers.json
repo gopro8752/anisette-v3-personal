@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "My TrueNAS Anisette",
+      "address": "https://server.vipyrs.com"
+    }
+  ]
+}
