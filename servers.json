@@ -2,7 +2,7 @@
   "servers": [
     {
       "name": "My TrueNAS Anisette",
-      "address": "https://server.vipyrs.com"
+      "address": "http://192.168.1.151:6969"
     }
   ]
 }
